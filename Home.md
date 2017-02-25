@@ -11,3 +11,7 @@
  ListNode **pointer = dummy**; //pointer is used to manipulate the result list<br/>
  ...<br/>
  return **dummy.next**;//dummy.next is the real head of the desired result<br/>
+
+# For sorting, if requirement is **constant space** complexity and **O(n*logn) time** complexity<br/>
+* SinglyLinkedList -> use merge sort
+* DoublyLinkedList -> use quick sort

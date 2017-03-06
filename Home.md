@@ -15,3 +15,21 @@
 # For sorting, if requirement is **constant space** complexity and **O(n*logn) time** complexity<br/>
 * SinglyLinkedList -> use merge sort
 * DoublyLinkedList -> use quick sort
+
+# Universal function of reversing an array
+	private static void reverse(int[] nums, int begin, int end)
+	{
+		end--;//for end is the length of the array
+		while(begin<end)
+		{
+			swap(nums, begin++, end--);
+		}
+	}
+
+	private static void swap(int[] nums, int i, int j)
+	{
+		int tmp = nums[i];
+		nums[i] = nums[j];
+		nums[j] = tmp;
+	}
+
